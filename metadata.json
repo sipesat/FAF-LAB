@@ -1,0 +1,8 @@
+{
+  "name": "PACEUP — Personal Running Coach",
+  "description": "Digital personal running coach platform for structured training plans, pace analysis, run logging, recovery tracking, and performance insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
